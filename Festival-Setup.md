@@ -1,6 +1,6 @@
 We travel to festivals with our "Lötzelt" (soldering tent) and give the visitors the opportunity to be creative with our soldering kits. Often beyond our own imagination
 
-<img src=images/festival/setup/tent_setup_(1).jpg height="300">
+<img src=images/festival/setup/tent_setup_(1).jpg width="700">
 
 # Results
 
@@ -12,12 +12,9 @@ We travel to festivals with our "Lötzelt" (soldering tent) and give the visitor
 
 <img src=images/festival/butterfly/butterfly_creative_(8).jpg height="500"> <img src=images/festival/butterfly/butterfly_creative_(1).jpg height="500">
 
-<img src=images/festival/butterfly/butterfly_creative_(2).jpg width="450">
-<img src=images/festival/butterfly/butterfly_creative_(3).jpg width="450">
-<img src=images/festival/butterfly/butterfly_creative_(5).jpg width="450">
-<img src=images/festival/butterfly/butterfly_creative_(6).jpg width="450">
-<img src=images/festival/butterfly/butterfly_creative_(7).jpg width="450">
-<img src=images/festival/butterfly/butterfly_creative_(4).jpg width="450">
+<img src=images/festival/butterfly/butterfly_creative_(2).jpg width="450"><img src=images/festival/butterfly/butterfly_creative_(3).jpg width="450">
+<img src=images/festival/butterfly/butterfly_creative_(5).jpg width="450"><img src=images/festival/butterfly/butterfly_creative_(6).jpg width="450">
+<img src=images/festival/butterfly/butterfly_creative_(7).jpg width="450"><img src=images/festival/butterfly/butterfly_creative_(4).jpg width="450">
 
 ## Unique unicorn
 
@@ -58,10 +55,10 @@ Don't be afraid. Start small and simple with a few solder stations and a few woo
 
 * a tent or shelter from rain and sun
 
-  <img src=images/festival/setup/tent_setup_(10).jpg height="500">
+  <img src=images/festival/setup/tent_setup_(10).jpg width="700">
 * 10 tables and 10 benches
 
-  <img src=images/festival/setup/tent_setup_(2).jpg height="500">
+  <img src=images/festival/setup/tent_setup_(2).jpg width="700">
   
 * 18 solder stations
   * cheap or expensive ones, does not really matter - we began with the 25€ blue ones from Conrad and threw some ~150€ from Ersa and Hakko in the mix later when we had the donations
@@ -96,8 +93,8 @@ Many people will come, separate your tent into sections
 
    Arrange tables in 2 facing "U"s. With 3 stations per table, so the tutors (minimum 2 persons) can freely roam in the middle and help people. Often people come in pairs, do not cramp more stations onto one table. And do not let other people be in the middle. Thats your little room of freedom. Also keep the multimeters, additional solder, wire strippers and expensive solder kits there. Stacks of boxes are nice.
 
-   <img src=images/festival/setup/tent_setup_(6).jpg height="500">
+   <img src=images/festival/setup/tent_setup_(6).jpg width="700">
 
 3) deco station. Much hot glue and much decoration needed. Separate (!) from everything else, since there will be a big, big mess after a few hours
 
-   <img src=images/festival/setup/tent_setup_(5).jpg height="700">
+   <img src=images/festival/setup/tent_setup_(5).jpg width="700">
