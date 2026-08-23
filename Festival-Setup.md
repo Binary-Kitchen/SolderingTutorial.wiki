@@ -53,7 +53,7 @@ We travel to festivals with our "Lötzelt" (soldering tent) and give the visitor
 # Requisites
 Don't be afraid. Start small and simple with a few solder stations and a few wooden pegs and blinky LEDs. No need to go to the full setup we have now after years and years
 
-Quickstart: Mini Mobile Setup
+Quickstart: [Mini Mobile Setup ](https://github.com/Binary-Kitchen/SolderingTutorial/wiki/Mini-Mobile-Setup)
 
 * a tent or shelter from rain and sun
 
